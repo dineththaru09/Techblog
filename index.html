@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechBlog brings you the latest technology news, honest gadget reviews, AI updates and practical tutorials.">
+  <meta name="keywords" content="technology, tech news, gadget reviews, AI, tutorials, smartphones">
+  <meta name="author" content="TechBlog">
+  <title>TechBlog — Technology, Made Simple</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announcement">Your daily dose of technology. <a href="#newsletter">Join our newsletter →</a></div>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">T</span>Tech<span>Blog</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav">
+      <a class="active" href="#home">Home</a>
+      <a href="#latest">Latest</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#tutorials">Tutorials</a>
+      <a href="#ai">AI & Software</a>
+      <a href="#about">About</a>
+    </nav>
+    <button class="search-open" id="searchOpen" aria-label="Open search">⌕</button>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> THE FUTURE, EXPLAINED</div>
+        <h1>Technology moves fast.<br><em>Stay ahead.</em></h1>
+        <p>Discover the latest tech stories, practical guides, and honest reviews — all in one place.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#latest">Explore articles <span>↗</span></a>
+          <a class="text-link" href="#about">What is TechBlog? <span>→</span></a>
+        </div>
+        <div class="hero-meta"><div class="avatar-stack"><i>TB</i><i>AI</i><i>PC</i></div><span>Curious minds. Smarter technology.</span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1100&q=85" alt="Close-up of modern computer circuit board">
+        <div class="floating-card"><span class="pulse"></span><div><b>What's next?</b><small>Explore the world of tech</small></div><strong>↗</strong></div>
+        <div class="hero-tag">TECHNOLOGY<br><b>WITHOUT THE NOISE.</b></div>
+      </div>
+    </section>
+
+    <section class="trending-strip">
+      <div class="container trending-inner"><b class="trending-label">TRENDING NOW</b><span>Artificial Intelligence</span><span class="trend-dot">•</span><span>Smartphones</span><span class="trend-dot">•</span><span>Cybersecurity</span><span class="trend-dot">•</span><span>Future Tech</span></div>
+    </section>
+
+    <section class="section container" id="latest">
+      <div class="section-heading"><div><div class="eyebrow">FRESH PERSPECTIVES</div><h2>Latest <em>stories.</em></h2></div><a class="text-link" href="#all-articles">View all articles <span>→</span></a></div>
+      <div class="filter-row" id="filters">
+        <button class="filter active" data-filter="All">All articles</button>
+        <button class="filter" data-filter="Technology">Technology</button>
+        <button class="filter" data-filter="Reviews">Reviews</button>
+        <button class="filter" data-filter="AI & Software">AI & Software</button>
+        <button class="filter" data-filter="Tutorials">Tutorials</button>
+      </div>
+      <div class="article-grid" id="articleGrid">
+        <article class="article-card featured-card" data-category="Technology" data-title="The technology trends shaping our digital future">
+          <a class="article-image" href="#article" data-article="0"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=85" alt="People working with technology"><span class="image-label">FEATURED STORY</span></a>
+          <div class="article-info"><div class="article-meta"><span>TECHNOLOGY</span><span>6 MIN READ</span></div><h3><a href="#article" data-article="0">The Technology Trends Shaping Our Digital Future</a></h3><p>From smarter devices to connected experiences, explore the innovations changing how we live and work.</p><div class="byline"><span class="author-avatar">TB</span><span>TechBlog Editorial</span><span>•</span><span>Dec 18, 2026</span></div></div>
+        </article>
+        <article class="article-card" data-category="Reviews" data-title="What to look for before buying your next smartphone">
+          <a class="article-image" href="#article" data-article="1"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85" alt="Modern smartphone on a desk" onerror="this.src='https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85'"></a>
+          <div class="article-info"><div class="article-meta"><span>REVIEWS</span><span>5 MIN READ</span></div><h3><a href="#article" data-article="1">What to Look for Before Buying Your Next Smartphone</a></h3><p>A simple checklist covering performance, cameras, battery life and long-term value.</p><div class="byline"><span class="author-avatar purple">TB</span><span>TechBlog Editorial</span><span>•</span><span>Dec 16, 2026</span></div></div>
+        </article>
+        <article class="article-card" data-category="AI & Software" data-title="Artificial intelligence tools worth exploring">
+          <a class="article-image" href="#article" data-article="2"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=85" alt="Abstract artificial intelligence visual"></a>
+          <div class="article-info"><div class="article-meta"><span>AI & SOFTWARE</span><span>4 MIN READ</span></div><h3><a href="#article" data-article="2">AI Tools Worth Exploring for Everyday Productivity</a></h3><p>Discover how useful AI tools can help with research, writing, planning and creative work.</p><div class="byline"><span class="author-avatar orange">TB</span><span>TechBlog Editorial</span><span>•</span><span>Dec 14, 2026</span></div></div>
+        </article>
+        <article class="article-card" data-category="Tutorials" data-title="Simple ways to improve your online security">
+          <a class="article-image" href="#article" data-article="3"><img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=900&q=85" alt="Cybersecurity lock illustration"></a>
+          <div class="article-info"><div class="article-meta"><span>TUTORIALS</span><span>7 MIN READ</span></div><h3><a href="#article" data-article="3">Simple Ways to Improve Your Online Security</a></h3><p>Build safer digital habits with stronger passwords, two-factor authentication and updates.</p><div class="byline"><span class="author-avatar green">TB</span><span>TechBlog Editorial</span><span>•</span><span>Dec 12, 2026</span></div></div>
+        </article>
+        <article class="article-card" data-category="Technology" data-title="How wearable technology is evolving">
+          <a class="article-image" href="#article" data-article="4"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85" alt="Smart watch close up"></a>
+          <div class="article-info"><div class="article-meta"><span>TECHNOLOGY</span><span>4 MIN READ</span></div><h3><a href="#article" data-article="4">How Wearable Technology Is Becoming More Useful</a></h3><p>Smart watches and connected accessories are moving beyond notifications into everyday utility.</p><div class="byline"><span class="author-avatar">TB</span><span>TechBlog Editorial</span><span>•</span><span>Dec 10, 2026</span></div></div>
+        </article>
+        <article class="article-card" data-category="Reviews" data-title="A practical guide to choosing a laptop">
+          <a class="article-image" href="#article" data-article="5"><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85" alt="Laptop on a clean desk"></a>
+          <div class="article-info"><div class="article-meta"><span>REVIEWS</span><span>6 MIN READ</span></div><h3><a href="#article" data-article="5">A Practical Guide to Choosing the Right Laptop</a></h3><p>Understand processors, memory, storage and display choices before making your next purchase.</p><div class="byline"><span class="author-avatar purple">TB</span><span>TechBlog Editorial</span><span>•</span><span>Dec 08, 2026</span></div></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No articles found in this category.</p>
+    </section>
+
+    <section class="topic-section" id="reviews"><div class="container topic-layout"><div><div class="eyebrow">EXPLORE BY INTEREST</div><h2>Find your next<br><em>deep dive.</em></h2><p>Whether you love the newest gadgets or want to understand the tools you use every day, there is something here for you.</p></div><div class="topic-list">
+      <a href="#latest" class="topic-item" data-topic="Technology"><span class="topic-icon">⌘</span><span><b>Technology</b><small>Ideas and innovations shaping tomorrow</small></span><strong>↗</strong></a>
+      <a href="#latest" class="topic-item" data-topic="Reviews"><span class="topic-icon">◈</span><span><b>Reviews</b><small>Thoughtful insights before you buy</small></span><strong>↗</strong></a>
+      <a href="#latest" class="topic-item" data-topic="AI & Software"><span class="topic-icon">✳</span><span><b>AI & Software</b><small>Smarter tools and digital workflows</small></span><strong>↗</strong></a>
+      <a href="#latest" class="topic-item" data-topic="Tutorials"><span class="topic-icon">⌁</span><span><b>Tutorials</b><small>Practical guides, explained simply</small></span><strong>↗</strong></a>
+    </div></div></section>
+
+    <section class="newsletter-section container" id="newsletter"><div class="newsletter-card"><div><div class="eyebrow">STAY IN THE LOOP</div><h2>Good tech reads.<br><em>Right in your inbox.</em></h2><p>Get our latest stories and useful tech tips. No spam, just the good stuff.</p></div><form id="newsletterForm"><label for="email">Your email address</label><div class="email-control"><input type="email" id="email" placeholder="you@example.com" required><button type="submit">Subscribe <span>→</span></button></div><small id="newsletterMessage">By subscribing, you agree to receive updates from TechBlog.</small></form></div></section>
+
+    <section class="about-section container" id="about"><div class="about-mark">T<span>.</span></div><div><div class="eyebrow">ABOUT TECHBLOG</div><h2>Technology, made <em>understandable.</em></h2><p>TechBlog is an independent technology publication built for curious people. We share approachable explainers, practical tutorials and thoughtful perspectives on the products and ideas shaping our digital lives.</p><a class="text-link" href="mailto:hello@techblog.example">Get in touch <span>→</span></a></div></section>
+  </main>
+
+  <footer><div class="container footer-top"><a class="brand" href="#"><span class="brand-mark">T</span>Tech<span>Blog</span></a><p>Stay curious. Stay connected.</p><div class="footer-links"><a href="#home">Home</a><a href="#latest">Articles</a><a href="#about">About</a><a href="mailto:hello@techblog.example">Contact</a></div></div><div class="container footer-bottom"><span>© 2026 TechBlog. All rights reserved.</span><span>Built for curious minds.</span></div></footer>
+
+  <div class="search-overlay" id="searchOverlay"><div class="search-box"><button class="search-close" id="searchClose">×</button><div class="eyebrow">SEARCH TECHBLOG</div><input id="searchInput" type="search" placeholder="Search articles, topics..."><p>Try “AI”, “smartphone” or “security”.</p><div id="searchResults"></div></div></div>
+  <div class="article-modal" id="articleModal"><div class="modal-content"><button class="modal-close" id="modalClose">×</button><div id="modalBody"></div></div></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
